@@ -1,0 +1,13 @@
+{
+  "name": "kitchen-herald-homepage",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Redesigned static HTML/CSS/JS homepage for Kitchen Herald (B2B Media for the Culinary Industry).",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
